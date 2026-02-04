@@ -6,7 +6,6 @@ import com.algaworks.algasensors.temperature.monitoring.domain.model.SensorAlert
 import com.algaworks.algasensors.temperature.monitoring.domain.model.SensorId;
 import com.algaworks.algasensors.temperature.monitoring.domain.repository.SensorAlertRepository;
 import io.hypersistence.tsid.TSID;
-import jakarta.*;
 import jakarta.validation.constraints.NotNull;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
